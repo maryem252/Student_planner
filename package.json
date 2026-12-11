@@ -1,0 +1,8 @@
+{
+  "name": "student-planner",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local student planner with an optional secure AI study assistant",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
